@@ -1,0 +1,11 @@
+# Shiny application configuration for deployment
+
+[shiny]
+# Location of the Shiny application file
+app_dir = "."
+
+# The Python file containing the app
+python_file = "app.py"
+
+# The name of the Shiny app object in the Python file
+app_object = "app"

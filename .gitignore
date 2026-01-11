@@ -1,0 +1,65 @@
+# .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Shiny
+rsconnect/
+rsconnect-python/
+.Rproj.user
+
+# Environment
+.env
+.env.local
+
+# Documentation files (local only)
+*READ_ME*.md
+*APPENDIX*.md
+ARCHITECTURE.md
+*SUMMARY*.md
+*CHECKLIST*.md
+*GUIDE*.md
+DEPLOYMENT.md
+QUICK_REFERENCE.md
+INDEX.md
+
